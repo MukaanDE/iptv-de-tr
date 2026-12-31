@@ -1,16 +1,16 @@
 #EXTM3U
 #EXTINF:-1 tvg-chno="124" group-title="Deutsch" tvg-logo="https://i.imgur.com/zZOk3nh.png",ProSieben
-http://iptv-heimnetz.local:8797/tv/124/index.m3u8
+https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
 #EXTINF:-1 tvg-chno="151" group-title="Deutsch" tvg-logo="https://i.imgur.com/6pulSHZ.png",Kabel Eins
-http://iptv-heimnetz.local:8797/tv/151/index.m3u8
+https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
 #EXTINF:-1 tvg-chno="202" group-title="Deutsch" tvg-logo="https://i.imgur.com/94K94k2.png",RTL
-http://iptv-heimnetz.local:8797/tv/202/index.m3u8
+https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
 #EXTINF:-1 tvg-chno="203" group-title="Deutsch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png",RTL Zwei
-http://iptv-heimnetz.local:8797/tv/203/index.m3u8
+https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
 #EXTINF:-1 tvg-chno="204" group-title="Deutsch" tvg-logo="https://i.imgur.com/QPcmfZb.png",VOX
 https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
 #EXTINF:-1 tvg-chno="205" group-title="Deutsch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png",SAT.1 Gold HD
-http://iptv-heimnetz.local:8797/tv/205/index.m3u8
+https://s5.hopslan.com/SAT1GOLD0/index.m3u8
 #EXTINF:-1 tvg-chno="206" group-title="Deutsch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png",sixx
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
 #EXTINF:-1 tvg-chno="207" group-title="Deutsch" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png",Nitro
